@@ -1,0 +1,20 @@
+{
+  "name": "gilded-rose-typescript",
+  "version": "1.0.0",
+  "description": "Gilded Rose refactoring kata in TypeScript with characterization tests",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "compile": "tsc --noEmit",
+    "fixture": "tsx test/golden-master-text-test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite-tsconfig-paths": "^5.1.0",
+    "vitest": "^3.0.0"
+  }
+}
